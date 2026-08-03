@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <!-- contains information about webpage -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Card Generator</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <h1>Movie Card Generator</h1>
+    <div class="form-box"> <!--div = box , form box contains input , button etc-->
+        <input 
+        type="text"
+        id="movieUrl"
+        placeholder="Movie Image URL"
+        >
+        <!--input = creates a place where user can type//
+        //text = accept text//
+        //id = for searching document.getElementById("movieUrl") in js//-->
+        <input
+        type="text"
+        id="movieName"
+        placeholder="Movie Name">
+
+        <input
+        type="number"
+        id="movieRating"
+        placeholder="Rating (out of 10)"
+        min="0"
+        max="10">
+
+        <button onclick="addMovie()"> 
+            Add Movie</button> <!--function addMovie(){} in js -->
+
+        <div
+        id="movieContainer"
+        class="movie-container">
+        </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
