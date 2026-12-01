@@ -1,0 +1,114 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222;
+}
+
+.container {
+    max-width: 620px;
+    margin: 40px auto;
+    padding: 18px;
+    background-color: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* Main heading */
+h1 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+/* Section headings */
+h2 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 20px;
+    margin-bottom: 12px;
+}
+
+/* Form layout */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Input fields */
+input,
+select {
+    width: 100%;
+    padding: 9px 14px;
+    border: 1px solid #d8d8d8;
+    border-radius: 25px;
+    background-color: #fff;
+    font-size: 13px;
+    outline: none;
+    color: #333;
+}
+
+input:focus,
+select:focus {
+    border-color: #999;
+}
+
+/* Add Student button */
+button {
+    width: 100%;
+    padding: 9px;
+    border: none;
+    border-radius: 25px;
+    background-color: #eeeeee;
+    color: #555;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #dddddd;
+}
+
+/* Student list */
+.student-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+/* Student card */
+.student-card {
+    padding: 14px 10px;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+.student-card h3 {
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #222;
+}
+
+.student-card p {
+    font-size: 11px;
+    color: #777;
+}
+
+/* Responsive design */
+@media (max-width: 700px) {
+    .container {
+        margin: 20px 12px;
+    }
+}
